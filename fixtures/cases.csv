@@ -1,0 +1,4 @@
+name,demand,capacity,latency,risk,weight,score,decision
+case_1,66,93,9,5,12,226,accept
+case_2,87,107,26,18,13,183,accept
+case_3,67,88,18,21,10,124,review
