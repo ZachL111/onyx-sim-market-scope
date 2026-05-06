@@ -1,0 +1,6 @@
+name,focus,signal,slack,drag,confidence,score,lane
+baseline,input pressure,49,34,11,89,188,ship
+stress,state drift,80,27,22,93,214,ship
+edge,review cost,60,24,32,94,142,ship
+recovery,decision risk,76,42,25,82,201,ship
+stale,input pressure,65,52,14,79,219,ship
